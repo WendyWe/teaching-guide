@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BLESS 使用指南</title>
+    <link rel="stylesheet" href="bless-into-b.css">
+</head>
+<body>
+
+    <div class="card">
+        <div id="tutorial-box">
+            <h2 id="step-title">載入中...</h2>
+            <div id="step-content" class="content-container">
+                </div>
+            <div class="footer">
+                <span id="progress-text">Step 1 / 6</span>
+                <button id="next-btn">下一步</button>
+            </div>
+        </div>
+
+        
+<div id="quiz-box" class="hidden">
+    <h2>知識小檢查</h2>
+    <p class="subtitle">請選出正確的說明以開啟網頁：</p>
+    <form id="quiz-form">
+        <div class="question">
+            <p>1. 關於「心理位移書寫」的字數要求，下列何者正確？</p>
+            <label><input type="radio" name="q1" value="A"> 隨意寫幾個字，只要有輸入內容即可通關</label>
+            <br>
+            <label><input type="radio" name="q1" value="B"> 為確保練習效果，每個位格（我、你、他...）建議至少書寫 20 字</label>
+        </div>
+
+        <div class="question">
+            <p>2. 在心理位移書寫的第四階段「回歸人稱我」時，應該書寫什麼內容？</p>
+            <label><input type="radio" name="q2" value="A"> 描述「此刻當下」的心情與感受，而非事件本身</label>
+            <br>
+            <label><input type="radio" name="q2" value="B"> 繼續重複描述剛剛發生的事件經過</label>
+        </div>
+
+       <div class="question">
+            <p>3. 若擔心網路不穩導致書寫內容消失，建議採取的做法為何？</p>
+            <label><input type="radio" name="q3" value="A"> 消失了就自認倒楣，再重寫一次即可</label>
+            <br>
+            <label><input type="radio" name="q3" value="B"> 可先在個人記事本撰寫，再複製貼上至系統，保障參與進度</label>
+        </div>
+
+        <div class="question">
+            <p>4. 若想獲得 500 元的「基本參與獎勵」，每週至少需完成幾篇書寫？</p>
+            <label><input type="radio" name="q4" value="A"> 每週只要有寫 1 篇即可</label>
+            <br>
+            <label><input type="radio" name="q4" value="B"> 每週至少需完成 2 篇「心理位移書寫」</label>
+        </div>
+
+        <div class="question">
+            <p>5. 關於 1,000 元加碼獎勵的「抽獎資格」，下列何者正確？</p>
+            <label>
+                <input type="radio" name="q5" value="A"> 
+                任意兩週的練習時長達 50 分鐘以上（約每週完成 5 篇書寫）
+            </label>
+            <br>
+            <label>
+                <input type="radio" name="q5" value="B"> 
+                只要註冊帳號並登入過一次，即可獲得抽獎資格
+            </label>
+        </div>
+
+        <button type="button" id="submit-btn">驗證並進入 BLESS</button>
+    </form>
+    <p id="error-hint" class="error hidden">答案有誤，請回想一下教學內容喔！</p>
+</div>
+
+        <div id="success-box" class="hidden">
+            <div class="icon-success">✨</div>
+            <h2>準備就緒！</h2>
+            <p>你已掌握 BLESS 的使用方式。</p>
+            <a href="https://bless-sel-exp.onrender.com/" class="link-btn">正式進入 BLESS 網頁</a>
+        </div>
+    </div>
+
+    <script src="bless-into-b.js"></script>
+</body>
+</html>
